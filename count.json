@@ -35,45 +35,45 @@
     "success": 0,
     "failed": 2000,
     "by_year": {
-      "2015": {
+      "2016": {
         "sampled": 250,
-        "success": 88,
-        "failed": 162
-      },
-      "2018": {
-        "sampled": 250,
-        "success": 110,
-        "failed": 140
-      },
-      "2013": {
-        "sampled": 250,
-        "success": 100,
-        "failed": 150
-      },
-      "2019": {
-        "sampled": 250,
-        "success": 131,
-        "failed": 119
-      },
-      "2017": {
-        "sampled": 250,
-        "success": 111,
-        "failed": 139
+        "success": 0,
+        "failed": 250
       },
       "2020": {
         "sampled": 250,
-        "success": 107,
-        "failed": 143
+        "success": 0,
+        "failed": 250
+      },
+      "2017": {
+        "sampled": 250,
+        "success": 0,
+        "failed": 250
       },
       "2014": {
         "sampled": 250,
-        "success": 112,
-        "failed": 138
+        "success": 0,
+        "failed": 250
       },
-      "2016": {
+      "2018": {
         "sampled": 250,
-        "success": 109,
-        "failed": 141
+        "success": 0,
+        "failed": 250
+      },
+      "2019": {
+        "sampled": 250,
+        "success": 0,
+        "failed": 250
+      },
+      "2013": {
+        "sampled": 250,
+        "success": 0,
+        "failed": 250
+      },
+      "2015": {
+        "sampled": 250,
+        "success": 0,
+        "failed": 250
       }
     }
   }
