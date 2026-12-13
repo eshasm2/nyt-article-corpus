@@ -1,32 +1,32 @@
 {
   "total_in_dataset": 529924,
-  "total_fetched_all_runs": 474880,
-  "total_remaining": 55044,
+  "total_fetched_all_runs": 475840,
+  "total_remaining": 54084,
   "all_runs": {
     "by_year": {
       "2013": {
-        "fetched": 60345
+        "fetched": 60489
       },
       "2014": {
-        "fetched": 58124
+        "fetched": 58216
       },
       "2015": {
-        "fetched": 57216
+        "fetched": 57326
       },
       "2016": {
-        "fetched": 57809
+        "fetched": 57929
       },
       "2017": {
-        "fetched": 60180
+        "fetched": 60292
       },
       "2018": {
-        "fetched": 60648
+        "fetched": 60774
       },
       "2019": {
-        "fetched": 60478
+        "fetched": 60597
       },
       "2020": {
-        "fetched": 60080
+        "fetched": 60217
       }
     }
   },
@@ -42,38 +42,38 @@
       },
       "2020": {
         "sampled": 250,
-        "success": 86,
-        "failed": 164
-      },
-      "2018": {
-        "sampled": 250,
-        "success": 42,
-        "failed": 208
-      },
-      "2017": {
-        "sampled": 250,
-        "success": 133,
-        "failed": 117
-      },
-      "2013": {
-        "sampled": 250,
-        "success": 113,
-        "failed": 137
+        "success": 137,
+        "failed": 113
       },
       "2015": {
         "sampled": 250,
-        "success": 131,
-        "failed": 119
+        "success": 110,
+        "failed": 140
+      },
+      "2013": {
+        "sampled": 250,
+        "success": 144,
+        "failed": 106
+      },
+      "2017": {
+        "sampled": 250,
+        "success": 112,
+        "failed": 138
+      },
+      "2019": {
+        "sampled": 250,
+        "success": 119,
+        "failed": 131
       },
       "2016": {
         "sampled": 250,
         "success": 120,
         "failed": 130
       },
-      "2019": {
+      "2018": {
         "sampled": 250,
-        "success": 123,
-        "failed": 127
+        "success": 126,
+        "failed": 124
       }
     }
   }
