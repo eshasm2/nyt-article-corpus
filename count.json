@@ -1,32 +1,32 @@
 {
   "total_in_dataset": 529924,
-  "total_fetched_all_runs": 485404,
-  "total_remaining": 44520,
+  "total_fetched_all_runs": 486062,
+  "total_remaining": 43862,
   "all_runs": {
     "by_year": {
       "2013": {
-        "fetched": 61682
+        "fetched": 61769
       },
       "2014": {
-        "fetched": 59359
+        "fetched": 59446
       },
       "2015": {
-        "fetched": 58464
+        "fetched": 58539
       },
       "2016": {
-        "fetched": 59162
+        "fetched": 59249
       },
       "2017": {
-        "fetched": 61489
+        "fetched": 61563
       },
       "2018": {
-        "fetched": 61841
+        "fetched": 61917
       },
       "2019": {
-        "fetched": 61866
+        "fetched": 61952
       },
       "2020": {
-        "fetched": 61541
+        "fetched": 61627
       }
     }
   },
@@ -35,45 +35,45 @@
     "success": 0,
     "failed": 2000,
     "by_year": {
-      "2016": {
+      "2013": {
         "sampled": 250,
-        "success": 85,
-        "failed": 165
-      },
-      "2017": {
-        "sampled": 250,
-        "success": 85,
-        "failed": 165
-      },
-      "2014": {
-        "sampled": 250,
-        "success": 83,
-        "failed": 167
-      },
-      "2019": {
-        "sampled": 250,
-        "success": 84,
-        "failed": 166
+        "success": 87,
+        "failed": 163
       },
       "2020": {
         "sampled": 250,
-        "success": 92,
-        "failed": 158
+        "success": 86,
+        "failed": 164
       },
-      "2013": {
+      "2014": {
         "sampled": 250,
-        "success": 81,
-        "failed": 169
+        "success": 87,
+        "failed": 163
       },
-      "2015": {
+      "2016": {
         "sampled": 250,
-        "success": 79,
-        "failed": 171
+        "success": 87,
+        "failed": 163
+      },
+      "2019": {
+        "sampled": 250,
+        "success": 86,
+        "failed": 164
+      },
+      "2017": {
+        "sampled": 250,
+        "success": 74,
+        "failed": 176
       },
       "2018": {
         "sampled": 250,
-        "success": 36,
-        "failed": 214
+        "success": 76,
+        "failed": 174
+      },
+      "2015": {
+        "sampled": 250,
+        "success": 75,
+        "failed": 175
       }
     }
   }
